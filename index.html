@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Form</title>
+    <style>
+      .main {
+        width: 100%;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+      }
+      form {
+        width: 45%;
+        padding: 10px;
+        box-shadow: 0px 0px 20px #434552;
+        border-radius: 40px 0px;
+        background-image: linear-gradient(30deg, rgb(234, 102, 102) ,rgb(236, 236, 83),rgb(106, 106, 243),rgb(76, 211, 76),rgb(245, 159, 174), orange,indigo);
+      }
+      #name,
+      #email,
+      #phno,
+      #textarea,
+      #select {
+        width: 95%;
+        margin: 10px 1%;
+        padding: 10px;
+        font-size: 16px;
+        outline: none;
+        font-weight: bolder;
+        color: #0d1649;
+      }
+
+      form input:focus,
+      form select:focus,
+      form textarea:focus {
+        border: 4px solid #0026ff;
+        box-shadow: 0 0 20px rgba(0, 23, 155, 0.799);
+      }
+      label {
+        font-size: larger;
+        font-weight: bolder;
+        text-transform: capitalize;
+      }
+      .gender {
+        margin: 10px 0px 20px 0px;
+      }
+      .gender input {
+        margin-right: 10px;
+      }
+      .Skill {
+        margin: 10px;
+        display: grid;
+        grid-template-columns: auto auto;
+      }
+      .Skill label {
+        font-size: medium;
+        font-weight: 400;
+      }
+      #submit {
+        border: none;
+        margin-left: 45%;
+        font-size: 20px;
+        text-transform: capitalize;
+        background-color: #1f274f;
+        color: aliceblue;
+        border-radius: 0px 10px;
+        height: 40px;
+        width: 100px;
+      }
+      #submit:hover{
+        background-color: aquamarine;
+        cursor: pointer;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="main">
+      <form action="">
+        <input type="text" name="" id="name" placeholder="Enter Name" />
+        <input type="email" name="" id="email" placeholder="Enter Email" />
+        <input type="tel" name="" id="phno" placeholder="Enter Phno" />
+        <label for="Gender">Gender</label>
+        <div class="gender">
+          <input type="radio" name="Gender" />Male
+          <input type="radio" name="Gender" />Female
+          <input type="radio" name="Gender" />Other
+        </div>
+        <label for="">Skill</label>
+        <div class="Skill">
+          <label><input type="checkbox" /> HTML</label>
+          <label><input type="checkbox" /> CSS</label>
+          <label><input type="checkbox" /> JavaScript</label>
+          <label><input type="checkbox" /> JAVA</label>
+          <label><input type="checkbox" /> C++</label>
+          <label><input type="checkbox" /> Reactjs</label>
+          <label><input type="checkbox" /> PHP</label>
+          <label><input type="checkbox" /> Bootsrap</label>
+          <label><input type="checkbox" /> Git</label>
+          <label><input type="checkbox" /> SQL</label>
+        </div>
+        <label for="">select country</label>
+        <select name="" id="select">
+          <option value="">India</option>
+          <option value="">japan</option>
+          <option value="">USA</option>
+          <option value="">UAE</option>
+          <option value="">Katar</option>
+          <option value="">iran</option>
+          <option value="">chaina</option>
+          <option value="">thailend</option>
+          <option value="">Africa</option>
+          <option value="">Rasia</option>
+        </select>
+        <label for="">About our self</label>
+        <textarea name="" id="textarea"></textarea>
+        <input type="submit" name="" id="submit" value="submit"/>
+      </form>
+    </div>
+  </body>
+</html>
